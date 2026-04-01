@@ -1,0 +1,33 @@
+<!--<ul>
+  <li *ngFor="let x of student">{{x}}
+  </li>
+</ul>
+
+<ul>
+  <li *ngFor="let student of studentData">
+    {{student.name}} ,{{student.age}},{{student.email}}
+  </li>
+</ul>
+
+
+
+<div *ngIf="login; else elseBlock">
+<a href="">LogOut</a>
+</div>
+<ng-template #elseBlock>
+ <a href="/">LogIn</a>
+</ng-template>  
+--> 
+<h2>Student List</h2>
+<ul>
+  <li *ngFor="let x of studentData">
+     <span *ngIf="x.marks >= 50">
+       {{ x.name }} - Passed ({{ x.marks }})
+    </span>
+   <!--  <span *ngIf="x.marks < 50">
+       {{ x.name }} - Failed ({{ x.marks }})
+    </span>
+    -->
+  </li>
+</ul>
+
